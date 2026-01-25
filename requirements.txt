@@ -1,0 +1,8 @@
+numpy
+matplotlib
+scipy
+topfarm
+py_wake
+openmdao
+notebook
+pandas
